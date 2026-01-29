@@ -165,19 +165,14 @@ https://anotepad.com/notes/jp336kga
 
 ======================================================================================
 
-B860H_KERNEL.5.15.178_ON-WIFI  READY TOOLS OC & MIHOMO
+READY TOOLS OC & MIHOMO
 
-https://drive.usercontent.google.com/download?id=1A3CQo13sDf-q1JZBeKsQzt2Um0ND5NM-&export=download&authuser=0
+B860H_KERNEL.5.15.178_ON-WIFI
 
-======================================================================================
-
-READY TOOLS OC & NIKKI
-
-Link FW OpenWrt_s905x_23.05.5_Kernel135_OC-NIKKI_B860H-V1_WIFI-ON
-
-https://drive.usercontent.google.com/download?id=1T2qoe1YTuMwpEU0aH4vF9OdJUxJ-eoB8&export=download&authuser=0
+https://drive.usercontent.google.com/download?id=1cQWmXedkQsNhGl9pwluf2tdgrtT43mS8&export=download&authuser=0
 
 ======================================================================================
+
 
 
 
